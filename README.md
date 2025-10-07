@@ -11,10 +11,10 @@
 
 ## 谱面列表
 
-1 **Break Over** - K-Forest
+1 **Break Over** - K-Forest                                        (2023.02)
 
-2 **Defection** - TeddyLoid feat. DELTA
+2 **Defection** - TeddyLoid feat. DELTA                            (2023.02)
 
-3 **不跳舞就去死** - DJ小女孩
+3 **不跳舞就去死** - DJ小女孩                                      (2025.07)
 
-4 **Guess featuring Billie Eilish** - Charli xcx & Billie Eilish
+4 **Guess featuring Billie Eilish** - Charli xcx & Billie Eilish   (2025.09)
