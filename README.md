@@ -18,3 +18,13 @@
 3 **不跳舞就去死** - DJ小女孩
 
 4 **Guess featuring Billie Eilish** - Charli xcx & Billie Eilish
+
+5 **GIGANTO MACHINA** - Supa7onyz vs. Sound Piercer
+  （与 [@robot_1415](https://space.bilibili.com/86432535) 合作）
+
+6 **Clouds clear and...** - Qutabire
+
+7 **Pierrot Fixer** - ルゼ
+
+8 **Scene Seven: I. The Dance of Eternity** - Dream Theater
+
